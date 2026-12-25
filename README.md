@@ -88,7 +88,7 @@ The app's **astronaut scenarios are fictional**, while its research and modellin
 
 | Source | Role in AstroCare |
 | :--- | :--- |
-| **PhysioNet / Computing in Cardiology Challenge 2012** | Earth ICU vital-sign data for the browser-compatible prediction models; **8,000 stays** used for training in the reported workflow. |
+| **PhysioNet / Computing in Cardiology Challenge 2012** | Earth ICU vital-sign data for the browser-compatible prediction models; **3,200 stays** used for training in the reported workflow. |
 | **CDC NHANES 2017–2018** | Additional physiological data evaluated in the research pipeline. |
 | **NASA Open Science Data Repository, OSD-575** | Inspiration4 blood chemistry: **4 crew × 7 timepoints × 16 analytes**, shown as a research visualisation. |
 | **NASA Human Research Program & CSA resources** | The five hazards, remote-care context, radiation planning, and other mission-oriented evidence. |
